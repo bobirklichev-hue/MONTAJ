@@ -10,12 +10,14 @@
 | Фронтенд | `react-patterns`, `react-performance`, `typescript-patterns`, `nextjs-turbopack` |
 | Бэкенд и база | `backend-patterns`, `api-design`, `postgres-patterns`, `database-migrations` |
 | Качество и выпуск | `security-review`, `production-audit` |
-| Зависимости для orch-* | `orch-pipeline` (общий движок), `tdd-workflow` |
+| Зависимости для orch-* | `orch-pipeline`, `orch-change-feature`, `tdd-workflow` |
+
+Команды (`.claude/commands/`): `/plan`, `/build-fix`, `/feature-dev`, `/refactor-clean`.
 
 Агенты (`.claude/agents/`), которых вызывают orch-* навыки:
 `code-explorer`, `planner`, `architect`, `code-architect`, `tdd-guide`,
 `build-error-resolver`, `code-reviewer`, `security-reviewer`,
-`typescript-reviewer`, `react-reviewer`, `database-reviewer`.
+`typescript-reviewer`, `react-reviewer`, `database-reviewer`, `refactor-cleaner`.
 
 Правила (`.claude/rules/common/`) — общие правила ECC (стиль, тесты ≥80%, безопасность, git),
 на которые ссылаются навыки. Claude Code подгружает их в каждую сессию.
