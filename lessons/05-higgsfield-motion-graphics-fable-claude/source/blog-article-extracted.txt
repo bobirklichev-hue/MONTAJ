@@ -1,0 +1,324 @@
+most popular
+and in-de
+d all of it witho
+6)ut any motion graphics or editing skills.
+w$cd3b2012-9a61-4042-9877-8ce036ed0f4f
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/cd3b2012-9a61-4042-9877-8ce036ed0f4f.mp4
+w+2D Explainer - First Version (No Sound).mp4
+w82D explainer, first version: Claude alone, picture only.
+Make me a code-based 2D motion explainer with characters. It's for a life insurance company; the company is made up, so come up with a name yourself. Write the script, direct it and animate it yourself; a little humour in the script is welcome. 30 seconds long.
+Style: flat illustration built from simple rounded shapes, no outlines, with soft gradients and grainy shadows. The characters are simple and friendly.
+Colours: purple, yellow, and green, with orange as an accent; a light background, like paper with a fine grid.
+Motion: lively and smooth, no hard cuts — shapes flow from one scene into the next, elements pop in with a slight bounce, and there is time to read the text.
+No sound for now: send me the picture-only video first, we'll add sound after my notes. Don't ask questions: if something is missing, decide for yourself.
+w//supercomputer?model=anthropic/claude-fable-5-2
+claudeǲ
+HTo make it about your own product, change the first line of the request.ǲ
+w$f76acbe3-1e75-4845-b47e-880f0577dd2d
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/f76acbe3-1e75-4845-b47e-880f0577dd2d.mp4
+w!3D Product Ad - 30-Second Cut.mp4
+w43D product ad for a gaming mouse: the 30-second cut.
+I need a code-based 3D motion piece: a product film for a fictional brand that makes gaming mice. Everything is made in code — no stock footage and no generated video. Come up with the brand name, the model name and the logo yourself: the logo should be sharp and angular, in the spirit of esports brands, with no resemblance to any existing one. Write the script and direct it yourself.
+The product: a gaming mouse, matte black, with pink lighting. Pink is the only colour in the film, and it exists only as light. The glow has to feel alive: a soft halo, a pink pool of light on the desk under the mouse, a reflection in the glossy black surface. Nothing should blow out to white. Everything else is strict monochrome on black.
+Length 30 seconds, 1920×1080, 60 frames per second. No voiceover. The film ends on a pack shot with the logo.
+The camera has to impress; there should be no static scenes. I want depth of field, real motion blur, and hard cuts exactly on the beat.
+Graphics over the picture: thin technical lines, small captions in a monospaced font, large light numerals. Captions are anchored to the object and never leave the frame.
+Sound: Generate the sound design and the background music through the Higgsfield MCP. The sound design is effects only, no voice. Every sound sits exactly on its own event in the picture; no background beds "for atmosphere". The music is dark, minimal and electronic: a low drone, sparse accents on the cuts, no melody and no drums. Put the edit on its grid. The music must be clearly quieter than the effects. Before generating, show me the cost in credits and wait for my "yes". Conform the generated sound to the picture: sharp sounds must land on their events within one frame.
+Check the result yourself: a contact sheet, frames on the cuts and inside short events, sound-to-picture sync, loudness. Send me the finished MP4 and tell me briefly what you could not judge by ear and by eye. Work fast: a working version first, polish afterwards.
+w//supercomputer?model=anthropic/claude-fable-5-2
+claudeǲ
+w$4aa9123f-a5f4-4474-9815-3d04f6c31b2d
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/4aa9123f-a5f4-4474-9815-3d04f6c31b2d.mp4
+w$3D Product Ad - Final 18 Seconds.mp4
+wu3D product ad, final film, 18 seconds: speed ramps, the see-through mouse as a white line on black, new sound design.
+The start is good. Here is what I want changed.
+CAMERA
+Replace the scene at 6 seconds with a more interesting camera move: a speed ramp, where the camera tears in, hangs almost still, and tears away. Add 2 more speed ramps in other scenes, so that after second 5 they alternate: a speed ramp, a calm move like in this version, a speed ramp again, a calm move again. These notes are about the camera, to make the film impressive.
+SEE-THROUGH MOUSE
+Put the shots with the see-through mouse on a black background. So the drawing is a white line, not a black one, and the inside has to be readable.
+LENGTH
+Start the film at 0:03, so we cut the first scene. Then go up to second 16, and after the scene with the clicks go straight to the pack shot with the logo. It should come out at about 20 seconds.
+SOUND
+Don't change the background music. Generate a better sound design through Higgsfield, in Seedance 2.5. Before generating, show me the cost in credits and wait for my "yes".
+w//supercomputer?model=anthropic/claude-fable-5-2
+claudeǲ
+wThe picture is all code, but the sound comes from Higgsfield. Claude sends the finished cut to Higgsfield through MCP,
+w1https://higgsfield.ai/ai/video?model=seedance_2_5
+Seedance 2.5
+G makes the sound design, and Claude puts every sound back on its frame.ǲ
+Two notes on motion are in the request as well: every move goes accelerate, slow down, accelerate, and everything keeps moving in one direction.Ĳ
+Higgsfield generates the other views of the product, and Claude builds the 3D model in code as one smooth surface. It shows a sheet of 8 views next to the reference and waits. After you approve the model, it renders the 20-second film frame by frame and adds a music track and sound effects generated in Higgsfield.ǲ
+Request to Claude:
+We made
+otion graphics videos in about 12 hours in
+https://claude.ai
+Claude
+with Fable 5.2 and
+https://higgsfield.ai/mcp
+Higgsfield MCP
+G: a 2D explainer, a podcast Reel, a 3D product ad, and a launch video.
+In this guide, you'll follow every request we sent, in order, with the early cuts, the fixes, and what each video cost in time and money. You'll also get the design frames of the launch video and the 3D model from the bonus.
+w$81db933e-633b-4131-9e97-cba43ff993ae
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/81db933e-633b-4131-9e97-cba43ff993ae.png
+w'2D Explainer - First Version - Maya.png
+First version: Claude alone
+w$92b698b3-9b8f-4d87-9914-b66edf19a302
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/92b698b3-9b8f-4d87-9914-b66edf19a302.png
+w'2D Explainer - Final Version - Maya.png
+Final version: characters generated in Soul 2.0
+Before you start: connect Higgsfield and download the files
+Connect
+https://higgsfield.ai/mcp
+Higgsfield to Claude
+using the instructions on the MCP page. This lets Claude generate images, video clips, voice-over, music, and sound on Higgsfield directly from your conversation.
+blog-mcp-connect
+Launch Video - Design Frames (SVG).zip
+p — the five design frames from Step 4, so you can see what Claude should hand you before it animates anything.
+w$fe612bdc-02dd-4153-a66a-b12da7a41632
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/fe612bdc-02dd-4153-a66a-b12da7a41632.zip
+w&Launch Video - Design Frames (SVG).zip
+"Smart Glasses Bonus - 3D Model.zip
+A — the 3D model from the bonus in Step 3, in OBJ, FBX, and GLB.
+w$edd503d7-3ec6-4e72-a7af-3c5e1095bc8f
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/edd503d7-3ec6-4e72-a7af-3c5e1095bc8f.zip
+w"Smart Glasses Bonus - 3D Model.zip
+Step 1: Make a 2D explainer
+Start with the easiest video: a 30-second explainer for a made-up life insurance company. There is nothing to attach. You describe the video, and Claude comes up with the company, writes the script, and animates all 30 seconds in code.
+@Ask for the picture only. You add sound after you've checked it.
+Check the motion first: the shapes and the text should move smoothly, with time to read. Then look at the characters. Ours looked too simple, and the headings were plain. A character is a drawing, and a drawing is exactly what Higgsfield generates, so the next request keeps the story and replaces the characters.
+1.1 Generate the characters in Soul 2.0
+RIn the same chat, ask Claude to generate the characters through Higgsfield MCP in
+w,https://higgsfield.ai/ai/image?model=soul-v2
+Soul 2.0
+7 and to show you the options before it builds anything.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+lClaude comes back with 16 options, four for each character. All 16 cost 2 credits. Twelve of ours are below.
+SChoose one option for each character before continuing, and tell Claude which ones.
+1.2 Compare the two versions
+Claude uses the family you picked as a reference, redraws the characters in code, and animates them. The voice-over and the music are generated in Higgsfield.
+w$75335f6b-4ad9-4a4c-9992-f4a5bc48f23d
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/75335f6b-4ad9-4a4c-9992-f4a5bc48f23d.mp4
+w 2D Explainer - Final Version.mp4
+w\2D explainer, final version: characters from Soul 2.0, voice-over and music from Higgsfield.
+w$2af95165-101a-47d7-942a-9045486c0ff7
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/2af95165-101a-47d7-942a-9045486c0ff7.png
+w)2D Explainer - First Version - Family.png
+First version: the family
+w$17b20da7-2d2b-4345-a7e2-7024b0a26508
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/17b20da7-2d2b-4345-a7e2-7024b0a26508.png
+w)2D Explainer - Final Version - Family.png
+Final version: the family
+sCheck the hands and the head turns: they should look animated frame by frame. The headings should look handwritten.
+This is the assets-first rule: get the visuals in Higgsfield and approve them before you ask Claude to animate them. Step 4 uses the same rule for a launch video.
+0Step 2: Turn a raw recording into a podcast Reel
+This video starts from real footage: a raw podcast recording. Claude generates new camera angles through Higgsfield MCP and adds animated text and sound effects on top, all in one chat. It works with any footage you have: an interview, a webinar, a talking head.
+w$f115dfa4-6d09-42ff-a9c9-34655900264b
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/f115dfa4-6d09-42ff-a9c9-34655900264b.mp4
+w Podcast Reel - Raw Recording.mp4
+w3Podcast Reel, the input: the raw podcast recording.
+Attach two files to your first message: the raw recording and one video in the visual style you want. Ours is a video from the Higgsfield Instagram.
+w$5c91ba3b-0651-4dd6-ac6b-ef7ae6a98c81
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/5c91ba3b-0651-4dd6-ac6b-ef7ae6a98c81.mp4
+w,Podcast Reel - Style Reference (Excerpt).mp4
+wPPodcast Reel, the style reference (excerpt): text that flows from white to pink.
+The first request asks for everything at once.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2!
+w$e1c52b41-112c-450a-975c-6009d5098f84
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/e1c52b41-112c-450a-975c-6009d5098f84.mp4
+w Podcast Reel - First Version.mp4
+wDPodcast Reel, first version: the new angles are lost under the text.
+Check whether you can see the new angles. In our first version they got lost under the text, and the text still looked like subtitles, although the request said key words. The new camera angles are generated video, and the text is code. Both went out in one message, so the text went on top before we saw the angles. And every retry generated the clips again, in 4K.
+2.1 Generate the camera angles first
+Split the job into two stages. Stage 1 makes only the camera angles as 480p drafts, which is faster and cheaper, and regenerates the ones you approve in 4K. Stage 2 adds the text in code.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+When the drafts arrive, approve the angles.
+Reply to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+2.2 Add the text on top
+DCheck the 4K takes before any text goes on top, then start the text.
+Reply to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+w$fa1a9715-ce80-4846-b0a3-ae47cb200418
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/fa1a9715-ce80-4846-b0a3-ae47cb200418.mp4
+Podcast Reel - Final 4K.mp4
+wwPodcast Reel, final version in 4K with sound effects: the generated shots on top, the raw recording in the bottom half.
+Every shot on top is generated. Compare it with the recording: in the close-up, the hands make the same gestures as in the original footage, and the camera pan from one speaker to the other is the move the request asked for. The text keeps the gradients and the way the words animate in from the single reference. In the close-ups, Claude cut the speaker out of the shot, so the words go behind his head.
+0UThis is the one-job-at-a-time rule: first the video, then the motion graphics on top.
+Time and cost:
+about 2 hours with the iterations and about $35 of Claude usage. If you repeat these two stages, the new angles are about 930 Higgsfield credits. Claude keeps the full context, so the next clips come out much faster.
+3%Step 3: Build a 3D product ad in code
+This video starts from plain text: a product film for a gaming mouse that doesn't exist. There is no footage and no generated video. Every frame of the mouse is built in code, in one chat, without Blender or Cinema 4D. Only the sound comes from Higgsfield.
+3.1 Send notes on the cut
+Give Claude notes on the cut it already made: the camera moves, the see-through shots, the length, and the sound design. The rest of the film stays.
+Look at the moment when the mouse splits into layers: every layer gets its own label. Claude came up with the idea, drew the logo, and built the mouse from the text.
+CThis is the fix-don't-restart rule: send notes on the cut you have.
+3.2 Start from the fixed version
+The speed ramps and the white line on black were our fixes. To start from them, use this request: it is the first request with the notes already built in.
+Consolidated request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+Time and cost:
+@s about 4 hours, about $97 of Claude usage including the iterations, and 63 Higgsfield credits for the sound design.
+A13.3 Bonus: build smart glasses as a real 3D model
+One more 3D product film, this time for a pair of smart glasses. The mouse started from a description. Here Claude first builds a real 3D model of the product in code, shows it for approval, and only then renders the film.
+w$8bf026f5-8ada-4ca3-95e6-9446276881db
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/8bf026f5-8ada-4ca3-95e6-9446276881db.mp4
+w&Smart Glasses Bonus - Product Film.mp4
+wi3D product film for smart glasses: 20 seconds, animated in code, music and sound effects from Higgsfield.
+Attach one image of your product and replace the text in square brackets with your product and its name. Our reference image came from Higgsfield too: we asked for sci-fi smart glasses through MCP and picked one of the first six results
+w//supercomputer?model=anthropic/claude-fable-5-2
+w$d7253a98-da54-4844-a5cc-eeeb06dcfcc6
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/d7253a98-da54-4844-a5cc-eeeb06dcfcc6.mp4
+w,Smart Glasses Bonus - 3D Model Turntable.mp4
+w7The 3D model of the smart glasses on a 360° turntable.
+I"Smart Glasses Bonus - 3D Model.zip
+I- — the finished model in OBJ, FBX, and GLB.
+w$edd503d7-3ec6-4e72-a7af-3c5e1095bc8f
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/edd503d7-3ec6-4e72-a7af-3c5e1095bc8f.zip
+w"Smart Glasses Bonus - 3D Model.zip
+I&Check the shape before anything else.
+Some decisions Claude made by itself: it worked out where the display sits, picked the side camera as the detail to take apart, and came up with the parts inside it.
+O,Step 4: Make a launch video from a brand kit
+This is the kind of video a tech company orders when it ships a new feature. Ours is a 20-second launch film for Higgsfield, made as if the site only launched today.
+If a company asks you for one, ask for three things before you open Claude: the logo, the brand colors, and a couple of videos they like. That's the brand kit. We start from the Higgsfield site and Instagram. For your project, attach your reference clips and the brand kit.
+S,4.1 Design five frames before anything moves
+Start with the design, not the animation. Claude studies the brand from the two links, generates the photos in Soul and the clips in Seedance 2.5 through Higgsfield MCP, and lays out five design frames, one for each main scene. They are SVGs, so the text and the shapes stay sharp in 4K.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+V&Launch Video - Design Frames (SVG).zip
+V! — the same five frames as SVG.
+w$fe612bdc-02dd-4153-a66a-b12da7a41632
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/fe612bdc-02dd-4153-a66a-b12da7a41632.zip
+w&Launch Video - Design Frames (SVG).zip
+W}Check the headline and the photos. If you want a bigger headline or a different photo, change it here, before anything moves.
+X!4.2 Turn the frames into the film
+Once the frames look right, ask Claude to animate them. It reuses the photos and clips from the first request, comes up with the transitions, and generates the music through Higgsfield.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2!
+w$ac05646c-ceac-4675-b69c-481be23db756
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/ac05646c-ceac-4675-b69c-481be23db756.mp4
+Launch Video - Final 4K.mp4
+w)Launch video, final film: 20 seconds, 4K.
+Watch the little logo in the search result: it grows until it fills the screen, then the title comes in. The camera push-in into the site is the move the request asked for. The heroine and the giant cat were made in Seedance 2.5, and Claude picked the best takes itself.
+4.3 Fix one detail in one line
+The early cut said "Higgsfield is live", with footage inside the letters. We wanted solid letters and the word "here". One line in the same chat changes it in the code, and nothing is generated again.
+Request to Claude:
+w//supercomputer?model=anthropic/claude-fable-5-2
+w$47645162-8b0b-4eb6-8e58-cd5161a48570
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/47645162-8b0b-4eb6-8e58-cd5161a48570.jpg
+w)Launch Video - Title in the Early Cut.jpg
+-Early cut: "LIVE", footage inside the letters
+w$7cd2ab83-6114-445d-8ceb-4738cce54ce6
+wohttps://d2ol7oe51mr4n9.cloudfront.net/user_3JdxfCfYFP0Cn76oVrc3Mc5eXcF/7cd2ab83-6114-445d-8ceb-4738cce54ce6.jpg
+w%Launch Video - Title in the Final.jpg
+Final: "HERE", in a solid color
+If a client wants to change one word later, you change it in the code. You don't rebuild the whole video or spend extra credits regenerating the footage.
+Time and cost:
+au 3 to 4 hours, about $50 of Claude usage, and about 650 Higgsfield credits for the photos, the videos, and the music.
+What the four videos cost
+All four videos took about 12 hours. Claude usage came to $222, plus about 1,670 Higgsfield credits. That's the clean run, the way it is shown above. Each video took two or three iterations, and that's where most of the time went. The smart glasses were a separate project and are not in this table.
+Video
+Time
+Claude usage
+Higgsfield credits
+2D explainer
+2 hours
+Podcast Reel
+2 hours
+3D product ad
+4 hours
+Launch video
+3–4 hours
+Total
+12 hours
+1,669
+Make your first video
+If you're new to motion design, start with the 2D explainer: open the first request of Step 1 and change the first line to your product. If motion design is your job, give Claude your own storyboard and get the shots, the voices, and the sound through Higgsfield MCP. Claude takes the routine hours, and you keep the art direction. Share what you make in the
+https://discord.gg/higgsfield
+Higgsfield Discord
+blog-cta
+w9Make your first motion graphics video with Higgsfield MCP
+Connect Higgsfield MCP
+https://higgsfield.ai/mcp
+Same story, but the characters don't work for me. Generate them through the Higgsfield MCP, in Soul 2.0: they should look hand-painted, with real body proportions, all in one style. Show me the options first, so I can pick. Then build the video around the ones I pick, and animate the hands and the head turns frame by frame, everything else smooth. Make the headings look handwritten. Then add a lively voice-over and background music through Higgsfield.
+Turn the footage into a vertical Reel, adding motion graphics to match the words. Add additional camera angles using Seedance 2.5 through the Higgsfield MCP to make the video more dynamic. One of them is a camera turn from one speaker to the other, when the second one starts talking. Improve what's already there: pick the angles and the camera moves yourself. Then add text motion graphics on top, in code. I attached a video from the Higgsfield Instagram as a visual reference. Make the text in that style, with the colors flowing from white to pink like in the reference, and show the key words, not subtitles. Keep my raw recording in the bottom half and put the new version on top. Add sound effects, and finalize it in 4K.
+The angles got lost. Let's do it differently, in 2 stages.
+STAGE 1 · ANGLES ONLY
+Generate only the camera angles first, with no motion graphics on top. Add a wide top shot with some room around us, and a wide shot from behind the back of the one in glasses, a little from the side.
+Make them 480p drafts, not 4K. Show me the angles, and I'll tell you which ones are okay.
+Regenerate the angles I approve in 4K through Seedance 2.5 using a prompt. Show me the new takes before you add the text. No upscaling.
+STAGE 2 · TEXT ON TOP
+Only after that, add the text motion graphics, in code. It came out like subtitles again. Show the key words, closer to the meaning of what is said. Set the type in Space Grotesk, remove the shadows on the text, and make the motion more dynamic and smoother.
+Just the input at the bottom and the output on top, with no extra text.
+w,Both angles are okay. Regenerate them in 4K.
+w%The 4K takes look good. Add the text.
+I need a code-based 3D motion piece: a product film for a fictional brand that makes gaming mice. Everything is made in code — no stock footage and no generated video. Come up with the brand name, the model name and the logo yourself: the logo should be sharp and angular, in the spirit of esports brands, with no resemblance to any existing one. Write the script and direct it yourself.
+The product: a gaming mouse, matte black, with pink lighting. Pink is the only colour in the film, and it exists only as light. The glow has to feel alive: a soft halo, a pink pool of light on the desk under the mouse, a reflection in the glossy black surface. Nothing should blow out to white. Everything else is strict monochrome on black.
+Length about 20 seconds, 1920×1080, 60 frames per second. No voiceover. The film ends on a pack shot with the logo.
+The camera has to impress; there should be no static scenes. I want depth of field, real motion blur, and hard cuts exactly on the beat. Use speed ramps, where the camera tears in, hangs almost still, and tears away. After second 5 they alternate: a speed ramp, a calm move, a speed ramp again, a calm move again.
+Put the shots with the see-through mouse on a black background. So the drawing is a white line, not a black one, and the inside has to be readable.
+Graphics over the picture: thin technical lines, small captions in a monospaced font, large light numerals. Captions are anchored to the object and never leave the frame.
+Sound: Generate the sound design through Higgsfield, in Seedance 2.5, and the background music through the Higgsfield MCP. The sound design is effects only, no voice. Every sound sits exactly on its own event in the picture; no background beds "for atmosphere". The music is dark, minimal and electronic: a low drone, sparse accents on the cuts, no melody and no drums. Put the edit on its grid. The music must be clearly quieter than the effects. Before generating, show me the cost in credits and wait for my "yes". Conform the generated sound to the picture: sharp sounds must land on their events within one frame.
+Check the result yourself: a contact sheet, frames on the cuts and inside short events, sound-to-picture sync, loudness. Send me the finished MP4 and tell me briefly what you could not judge by ear and by eye. Work fast: a working version first, polish afterwards.
+Make a “Code Base Product Motion” product film for [product: OKO ONE smart shield glasses].
+All animation must be made with code (Three.js, frame-by-frame render in a headless browser, encoded to mp4). No AI video generation.
+MODEL REFERENCE
+I’m attaching an image of the product: [image].
+1. Use Higgsfield to generate the other views of the same object: front, side, top, back, three-quarter back.
+2. Build the 3D model in code as one continuous smooth surface (a loft along a spline), with no flat facets or hard corners.
+3. Show me a sheet with 8 views and a comparison “reference on top / model below” from the same angles. Do not render the film until I approve the model.
+Body: matte black #1C1C1C. Lens: neutral black mirror, no colour tint.
+LOOK
+- Backdrop: monochrome grey-to-white gradient. In some scenes the backdrop goes to black.
+- Lighting: studio softboxes that read as reflections; the light changes from scene to scene. No bloom, no glow halos.
+- No reflective surface under the product, only a soft shadow.
+- Compositing: depth haze, shallow depth of field, filmic S-curve, light sharpening, grain, moderate vignette.
+EDIT — 20 seconds, 16:9, 1080p, 30 fps
+1. Assembly (about 2.5 s): the film opens on the product taken apart; the parts land in place one after another, each with a label.
+2. Low angle from below on the lens and the nose cut-out.
+3. Tumble from the back to a front three-quarter view.
+4. X-ray: a scan passes across the body and reveals the internals.
+5. The side camera taken apart along its axis: cover glass, bezel, lens elements, barrel, sensor, board.
+6. Dark scene: a band of light travels down the side and the engraved logo flares as it passes.
+7. Dark scene: the whole inner face of the lens is an LED panel; it lights up white through a fine mosaic, with the interface on top.
+8. Dark scene: two pairs of glasses fly past, one over the other.
+9. Cloner: a twisted column, a grid with a wave of flips, a ring that winds back into a single product.
+10. Final front-on shot, then the title “[name]” set in Redaction Bold on black.
+MOTION
+- Cuts are speed ramps: motion accelerates into the cut and the next shot carries it on.
+- Rotations follow “accelerate – slow down – accelerate”.
+- Everything moves in one direction; no reversals and no bounce. Parts settle with a smooth deceleration.
+EFFECTS
+- Blob tracking (boxes with ids and coordinates, joined by a line) on the tumble, the fly-past and the cloner.
+- Colour inversion in short bursts of 2–4 frames, only on hits: the last part landing, the start of the tumble, the camera bursting apart, the first LED tile, the cut into the cloner grid, the final shot.
+SOUND
+Use Higgsfield to generate an original 20-second instrumental track (dark minimal electronic, about 120 BPM, hits on the cuts) and SFX: a whoosh on each cut, an impact on each inversion, digital noise on the mosaic, mechanical sounds on the assembly and the take-apart. Mix them with the video on the cut timings.
+DELIVERABLE
+An mp4 with sound and a contact sheet of key frames from every scene. After rendering, tell me what you checked and what you did not.
+https://higgsfield.ai
+https://www.instagram.com/higgsfield.ai
+I need a 20-second launch film for Higgsfield, 16:9, made in code. But we start with the design, as if we made it in Figma first.
+STUDY THE BRAND
+Open the site and the Instagram and study the identity: the colors, the fonts, how the text moves, what the people in the videos look like. Stick to this design and motion. Put together something of our own out of it, and keep the style 100%.
+ROUGH SCRIPT
+The first launch of the Higgsfield.ai site, and we show that you can generate video and images. Super handy tools.
+WHAT I NEED NOW
+5 pictures in SVG, one for each main scene: the title, images, image to video, text to video, and tools. Embed the photos and a still from each video. Keep the video clips separately for the animation. Fonts you can use: Inter, Space Grotesk. Put the five SVGs in a zip and give it to me.
+GENERATIONS
+Generate the photos in Soul and the videos in Seedance 2.5 through the Higgsfield MCP, and pick the best ones yourself. Study the characters on the Instagram: I need generations in roughly that style, more cinematic. Make the people Korean, and keep one heroine through the whole film. For text to video, show a giant white cat walking downtown.
+No animation yet. First I approve the pictures.
+Imagine Higgsfield is only launching today. Now build the 20-second launch film from these 5 pictures, 16:9, in 4K. Do it in code. The main thing is to make it look awesome!
+DESIGN
+The 5 pictures are the design: the title, images, image to video, text to video, and tools. Stick to it.
+SCRIPT
+Open on a search bar: we are looking for the site. Then the title. Then push the camera into the site and show what you can make there: images, one character in any scene, image to video, text to video, and super handy tools. Then "Made on Higgsfield", a wall of different videos, and an end card: "Now live" with the Higgsfield logo.
+GENERATIONS
+Use the photos from the SVGs and the video clips from the first step. If you only have the SVGs, use their stills as references to generate the missing clips. For any new assets, use Soul for photos and Seedance 2.5 for video through the Higgsfield MCP.
+MOTION
+Nothing should stand still for longer than 1.5 seconds. Add camera movement so it feels 3D. Come up with the transitions between the scenes yourself.
+SOUND
+Generate the music through Higgsfield.
+Surprise me!
+wkNot "Higgsfield is live". Make it "Higgsfield is here". No footage inside the letters, just a plain colour.
