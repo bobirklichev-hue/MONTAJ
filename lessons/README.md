@@ -8,3 +8,4 @@
 | № | Урок | Тема | Инструменты |
 |---|---|---|---|
 | 01 | [higgsfield-ai-realism-delivery-ad](01-higgsfield-ai-realism-delivery-ad/README.md) | 3-шаговый воркфлоу AI-реализма: рекламный ролик доставки «Higgos» (ассеты → режиссура → таймкод-промты) | Soul Cinema, Seedream 5.0 Pro, Claude + `higgsfield-timed-prompts`, Seedance 2.5 |
+| 02 | [higgsfield-stop-burning-credits-wyt-ad](02-higgsfield-stop-burning-credits-wyt-ad/README.md) | Как не сжигать кредиты: ч/б раскадровка → все состояния пропов → чинить кадр, а не перегенерировать (реклама пасты WYT) | Claude + MCP, Seedream 5.5 / 5.0 Pro, Soul Cinema, Seedance 2.5, скиллы `seedance-prompt-writer` + `acting-director` |
